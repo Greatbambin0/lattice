@@ -1,0 +1,29 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Obsidian
+.obsidian/
+
+# Personal data (if someone accidentally puts real data in)
+vault/Notes/
+vault/Daily Briefs/2*
+vault/Weekly Reviews/2*
+vault/Monthly Reviews/2*
+vault/Quarterly Reviews/2*
+vault/System/Inbox/*.md
+!vault/System/Inbox/_about.md
+vault/Working Documents/2*
+
+# Memory (populated by user, not shipped)
+memory/*.md
+!memory/MEMORY.md
+!memory/templates/
+
+# Environment
+.env
+
+# Editor files
+*.swp
+*.swo
+*~
